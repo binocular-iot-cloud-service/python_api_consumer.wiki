@@ -1,7 +1,7 @@
 # Getting started
 
 * Start by cloning the repository
-* Open the binocularAPI.py file and set your API key and client secret.
+* Open the `binocularAPI.py` file and set your API key and client secret.
 ```
 api_key = "[API_KEY goes here]"
 client_secret = "[CLIENT SECRET GOES HERE]"
@@ -50,4 +50,8 @@ Post some flags by a deviceId. The flags must conform to the,as specified in the
 ```
 >>> binocularAPI.setFlags("55f6b42d54b75359b88b5315", {"myFlag":"myFlagValue"})
 ```
+# Data format
+
+* Data must conform to definied datamodel in the Binocular cloud
+* Flags must conform to definied flagmodels in the Binocular cloud
 
