@@ -14,6 +14,12 @@ At this point you should have some JSON data presented in your terminal (or equi
 ## In bash
 In bash you can test the script (after editing credentials) by doing th following commands:
 
-`python`
-`import binocularAPI`
-`binocularAPI.getDevicetypes()`
+```
+$ python
+```
+```
+$ import binocularAPI
+```
+```
+$ binocularAPI.getDevicetypes()
+```
