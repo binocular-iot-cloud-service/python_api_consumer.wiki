@@ -18,8 +18,8 @@ In bash you can test the script (after editing credentials) by doing th followin
 $ python
 ```
 ```
-$ import binocularAPI
+>>> import binocularAPI
 ```
 ```
-$ binocularAPI.getDevicetypes()
+>>> binocularAPI.getDevicetypes()
 ```
